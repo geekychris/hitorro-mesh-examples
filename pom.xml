@@ -461,4 +461,15 @@
             <url>file://${hitorro.deploy.repo.path}</url>
         </repository>
     </distributionManagement>
+
+    <build>
+        <plugins>
+            <!-- Pinned so JUnit 5 tests are discovered (the default Surefire of older Maven predates JUnit Platform). -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+            </plugin>
+        </plugins>
+    </build>
 </project>
